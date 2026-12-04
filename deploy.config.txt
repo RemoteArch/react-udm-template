@@ -1,0 +1,10 @@
+# Déploiement - une ligne = une commande
+# Format : cmd | -- cmd (non critique) | && cmd (si la précédente a réussi) | deploy <args>
+# Doc complète : node deploy.mjs help
+#
+# Exemples :
+# deploy ./dist /www app.js,index.html --url https://exemple.com/file.php   # plusieurs paths (séparés par ,)
+# deploy ./front /tools --url https://exemple.com/file.php --excludes node_modules,dist
+# deploy ./front /tools --url https://exemple.com/file.php -u monuser -p monpass
+# -- pnpm run lint        # non critique : échec toléré, le run continue
+# && pnpm run build       # lancé seulement si la ligne précédente a réussi
