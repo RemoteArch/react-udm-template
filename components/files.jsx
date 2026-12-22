@@ -2198,9 +2198,9 @@ const FileManagers = ({apiurl}) => {
   }
 
   // Non authentifié
-  if (!isAuthenticated) {
-    return <Login onLogin={handleLogin} onLogout={handleLogout} />;
-  }
+  // if (!isAuthenticated) {
+  //   return <Login onLogin={handleLogin} onLogout={handleLogout} />;
+  // }
 
   // Authentifié - afficher le gestionnaire de fichiers
   if(apiurl && apiurl != ''){
